@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "HTML Complete Guide",
+    "description": "Master HTML basics including structure, forms, and semantic elements for modern web development.",
+    "category": "Web Development",
+    "url": "https://www.youtube.com/watch?v=UB1O30fR-EE",
+    "thumbnail": "https://img.youtube.com/vi/UB1O30fR-EE/hqdefault.jpg",
+    "createdAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "CSS Crash Course",
+    "description": "Build clean layouts using modern CSS, Flexbox, Grid, and responsive design techniques.",
+    "category": "Web Development",
+    "url": "https://www.youtube.com/watch?v=yfoY53QXEnI",
+    "thumbnail": "https://img.youtube.com/vi/yfoY53QXEnI/hqdefault.jpg",
+    "createdAt": "2024-01-20T10:00:00Z"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Tutorial for Beginners",
+    "description": "Understand variables, functions, DOM basics, and event handling with practical examples.",
+    "category": "Programming",
+    "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+    "thumbnail": "https://img.youtube.com/vi/W6NZfCO5SIk/hqdefault.jpg",
+    "createdAt": "2024-01-25T10:00:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Responsive Web Design",
+    "description": "Learn how to make websites look great on desktop, tablet, and mobile devices.",
+    "category": "Web Development",
+    "url": "https://www.youtube.com/watch?v=srvUrASNj0s",
+    "thumbnail": "https://img.youtube.com/vi/srvUrASNj0s/hqdefault.jpg",
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Git and GitHub for Beginners",
+    "description": "Start using version control and collaborate with teams using GitHub effectively.",
+    "category": "Tools & Version Control",
+    "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+    "thumbnail": "https://img.youtube.com/vi/RGOj5yH7evk/hqdefault.jpg",
+    "createdAt": "2024-02-05T10:00:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Build a Real-World Project",
+    "description": "Apply your skills by creating a practical project from scratch with best practices.",
+    "category": "Projects",
+    "url": "https://www.youtube.com/watch?v=3PHXvlpOkf4",
+    "thumbnail": "https://img.youtube.com/vi/3PHXvlpOkf4/hqdefault.jpg",
+    "createdAt": "2024-02-10T10:00:00Z"
+  }
+]

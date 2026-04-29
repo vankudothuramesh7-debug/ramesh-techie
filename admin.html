@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin panel for managing Ramesh Techie videos.">
+  <title>Ramesh Techie | Admin - Manage Videos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+    <div id="primaryNav" class="nav-links">
+      <a class="nav-link" href="index.html#home">Home</a>
+      <a class="nav-link" href="videos.html">Videos</a>
+      <a class="nav-link" href="index.html#timetable">Timetable</a>
+      <a class="nav-link" href="index.html#syllabus">Syllabus</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <a class="nav-link active" href="admin.html">Admin</a>
+      <a class="nav-link" href="/logout">Logout</a>
+    </div>
+  </nav>
+
+  <main class="site-main admin-page">
+    <section class="admin-section">
+      <div class="admin-header">
+        <div>
+          <h1>📹 Manage Videos</h1>
+          <p class="section-subtext">Add, edit, or delete videos from your library.</p>
+        </div>
+        <a href="/logout" class="btn-logout">Logout</a>
+      </div>
+
+      <!-- Add/Edit Video Form -->
+      <div class="admin-form-container">
+        <h2 id="formTitle">Add New Video</h2>
+        <form id="videoForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="videoTitle">Title *</label>
+              <input type="text" id="videoTitle" required placeholder="Enter video title">
+            </div>
+            <div class="form-group">
+              <label for="videoCategory">Category *</label>
+              <select id="videoCategory" required>
+                <option value="">Select a category...</option>
+                <option value="Web Development">Web Development</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Project and Career">Project and Career</option>
+                <option value="AI Video">AI Video</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="videoDescription">Description *</label>
+            <textarea id="videoDescription" rows="3" required placeholder="Enter video description"></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="videoUrl">Video URL *</label>
+              <input type="url" id="videoUrl" placeholder="https://www.youtube.com/watch?v=...">
+              <small>Enter a video URL, or use the upload option below.</small>
+            </div>
+            <div class="form-group">
+              <label for="videoFile">Upload Video</label>
+              <input type="file" id="videoFile" accept="video/*">
+              <small>If a file is selected, it will be used instead of the video URL.</small>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="videoThumbnail">Thumbnail URL (optional)</label>
+              <input type="url" id="videoThumbnail" placeholder="https://img.youtube.com/vi/.../hqdefault.jpg">
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">💾 Save Video</button>
+            <button type="button" id="cancelBtn" class="btn-secondary" style="display: none;">✕ Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Videos List -->
+      <div class="videos-list-container">
+        <div class="list-header">
+          <h2>📊 Your Videos</h2>
+          <select id="adminCategoryFilter" class="category-filter">
+            <option value="">All Categories</option>
+          </select>
+        </div>
+        <div id="videosList" class="videos-admin-list">
+          <!-- Videos will be loaded here -->
+        </div>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <div class="admin-header">
+        <div>
+          <h1>🗓️ Manage Timetable</h1>
+          <p class="section-subtext">Add, edit, or remove weekly class entries.</p>
+        </div>
+      </div>
+
+      <div class="admin-form-container">
+        <h2 id="timetableFormTitle">Add Timetable Entry</h2>
+        <form id="timetableForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="timetableDay">Day *</label>
+              <select id="timetableDay" required>
+                <option value="">Select a day...</option>
+                <option>Monday</option>
+                <option>Tuesday</option>
+                <option>Wednesday</option>
+                <option>Thursday</option>
+                <option>Friday</option>
+                <option>Saturday</option>
+                <option>Sunday</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="timetableTime">Time *</label>
+              <input type="text" id="timetableTime" required placeholder="e.g. 7:00 PM - 8:00 PM">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="timetableSubject">Subject *</label>
+              <input type="text" id="timetableSubject" required placeholder="e.g. Web Development">
+            </div>
+            <div class="form-group">
+              <label for="timetableTopic">Topic *</label>
+              <input type="text" id="timetableTopic" required placeholder="e.g. HTML Fundamentals">
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">💾 Save Entry</button>
+            <button type="button" id="cancelTimetableBtn" class="btn-secondary" style="display: none;">✕ Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="videos-list-container">
+        <div class="list-header">
+          <h2>📝 Timetable Entries</h2>
+        </div>
+        <div id="timetableList" class="videos-admin-list">
+          <!-- Timetable items will be loaded here -->
+        </div>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <div class="admin-header">
+        <div>
+          <h1>📚 Manage Syllabus</h1>
+          <p class="section-subtext">Create, edit, or remove syllabus topics.</p>
+        </div>
+      </div>
+
+      <div class="admin-form-container">
+        <h2 id="syllabusFormTitle">Add Syllabus Topic</h2>
+        <form id="syllabusForm">
+          <div class="form-group">
+            <label for="syllabusTitle">Topic Title *</label>
+            <input type="text" id="syllabusTitle" required placeholder="e.g. JavaScript Essentials">
+          </div>
+          <div class="form-group">
+            <label for="syllabusDetails">Details *</label>
+            <textarea id="syllabusDetails" rows="5" required placeholder="Enter each point on a new line"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">💾 Save Topic</button>
+            <button type="button" id="cancelSyllabusBtn" class="btn-secondary" style="display: none;">✕ Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="videos-list-container">
+        <div class="list-header">
+          <h2>📚 Syllabus Topics</h2>
+        </div>
+        <div id="syllabusList" class="videos-admin-list">
+          <!-- Syllabus items will be loaded here -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h2>Ramesh Techie</h2>
+        <p>Technical Education for Curious Minds</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html#home">Home</a>
+        <a href="videos.html">Videos</a>
+        <a href="index.html#timetable">Timetable</a>
+        <a href="index.html#syllabus">Syllabus</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Ramesh Techie. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

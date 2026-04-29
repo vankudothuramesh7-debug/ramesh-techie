@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Watch all Ramesh Techie videos in one place.">
+  <title>Ramesh Techie | Videos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+    <div id="primaryNav" class="nav-links">
+      <a class="nav-link" href="index.html#home">Home</a>
+      <a class="nav-link active" href="videos.html">Videos</a>
+      <a class="nav-link" href="index.html#timetable">Timetable</a>
+      <a class="nav-link" href="index.html#syllabus">Syllabus</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <a class="nav-link" href="login.html">Admin</a>
+    </div>
+  </nav>
+
+  <main class="site-main videos-page">
+    <section class="videos-library-section">
+      <h1>📚 Video Library</h1>
+      <p class="section-subtext">Learn from our collection of practical technology lessons.</p>
+
+      <!-- Search & Filter Controls -->
+      <div class="video-search-wrap">
+        <div class="search-container">
+          <label for="videoSearch" class="search-label">Search videos</label>
+          <input id="videoSearch" class="video-search-input" type="search" placeholder="🔍 Search by title or topic...">
+        </div>
+        <div class="filter-container">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter" class="category-filter">
+            <option value="">All Categories</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Videos Grid -->
+      <div id="videosGrid" class="videos-grid">
+        <!-- Videos will be loaded here -->
+      </div>
+
+      <!-- No Results Message -->
+      <p id="noResultsMessage" class="no-results-message" hidden>
+        🔎 No videos found. Try a different search or filter.
+      </p>
+
+      <!-- Pagination Controls -->
+      <div class="pagination-controls"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h2>Ramesh Techie</h2>
+        <p>Technical Education for Curious Minds</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html#home">Home</a>
+        <a href="videos.html">Videos</a>
+        <a href="index.html#timetable">Timetable</a>
+        <a href="index.html#syllabus">Syllabus</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Ramesh Techie. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

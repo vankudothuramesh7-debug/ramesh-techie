@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page character encoding -->
+  <meta charset="UTF-8">
+  <!-- Makes the page responsive on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Short page description used by search engines -->
+  <meta name="description" content="Ramesh Techie - Professional educational website for technical and learning content.">
+  <!-- Text shown on the browser tab -->
+  <title>Ramesh Techie</title>
+  <!-- Connects this HTML page to the CSS file -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky navigation bar -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+    <div id="primaryNav" class="nav-links">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="videos.html">Videos</a>
+      <a class="nav-link" href="#timetable">Timetable</a>
+      <a class="nav-link" href="#syllabus">Syllabus</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <a class="nav-link" href="login.html">Admin</a>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+  <header id="home" class="hero-section">
+    <h1>Hi, I'm Ramesh - Welcome to Ramesh Techie</h1>
+    <p>Learn Technology with Simple and Practical Videos</p>
+    <a class="hero-button" href="videos.html">Watch Videos</a>
+  </header>
+
+  <!-- Main content area of the page -->
+  <main class="site-main">
+    <!-- Featured videos section -->
+    <section id="videos" class="featured-videos">
+      <h2>Featured Videos</h2>
+      <p class="section-subtext">Start with these practical videos to build strong technical skills.</p>
+
+      <div id="homeVideosGrid" class="videos-grid"></div>
+      <p id="homeNoVideosMessage" class="no-results-message" hidden>
+        No videos are available yet. Add videos from the admin panel to show them here.
+      </p>
+    </section>
+
+    <!-- Weekly timetable section -->
+    <section id="timetable" class="timetable-section">
+      <h2>Weekly Class Timetable</h2>
+      <p class="section-subtext">Join the live sessions and follow a consistent learning schedule.</p>
+
+      <div class="table-responsive">
+        <table class="timetable-table">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Time</th>
+              <th>Subject</th>
+              <th>Topic</th>
+            </tr>
+          </thead>
+          <tbody id="timetableBody">
+            <tr>
+              <td>Monday</td>
+              <td>7:00 PM - 8:00 PM</td>
+              <td>Web Development</td>
+              <td>HTML Fundamentals</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>7:00 PM - 8:00 PM</td>
+              <td>Web Development</td>
+              <td>CSS Layouts and Flexbox</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>7:00 PM - 8:00 PM</td>
+              <td>Programming</td>
+              <td>JavaScript Basics</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>7:00 PM - 8:00 PM</td>
+              <td>Programming</td>
+              <td>DOM Manipulation</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>7:00 PM - 8:00 PM</td>
+              <td>Project Class</td>
+              <td>Mini Project Build</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Syllabus section with accordion -->
+    <section id="syllabus" class="syllabus-section">
+      <h2>Syllabus</h2>
+      <p class="section-subtext">Click on a subject to view the topics covered each week.</p>
+
+      <div class="accordion" id="syllabusAccordion">
+        <article class="accordion-item">
+          <button class="accordion-header" type="button" aria-expanded="false">
+            Web Development Basics
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <ul>
+              <li>Introduction to HTML structure</li>
+              <li>Forms, tables, and semantic tags</li>
+              <li>CSS fundamentals and selectors</li>
+              <li>Responsive design with Flexbox and Grid</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <button class="accordion-header" type="button" aria-expanded="false">
+            JavaScript Essentials
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <ul>
+              <li>Variables, data types, and operators</li>
+              <li>Functions and conditional logic</li>
+              <li>Loops and arrays</li>
+              <li>DOM selection and event handling</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <button class="accordion-header" type="button" aria-expanded="false">
+            Project and Career Skills
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <ul>
+              <li>Building a complete mini project</li>
+              <li>Debugging and code organization</li>
+              <li>Git and GitHub basics</li>
+              <li>Portfolio and interview preparation</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h2>Ramesh Techie</h2>
+        <p>Technical Education for Curious Minds</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="videos.html">Videos</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#syllabus">Syllabus</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Ramesh Techie. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Connects this HTML page to the JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
